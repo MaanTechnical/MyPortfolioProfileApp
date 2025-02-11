@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Man Singh | Front-End Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation Menu -->
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Section -->
+  <!-- Header Section -->
+  <header>
+    <div class="header-content">
+      <div class="profile-photo">
+        <img src="/assets/ManSinghPic.png" alt="Man Singh Photo">
+      </div>
+      <div class="intro">
+        <h1>Man Singh</h1>
+        <h3 class="fullStack">FullStack Developer</h3>
+        <div class="container">
+        <p>A results-driven developer with expertise in <span style="font-weight: bold;">Angular, .NET Core,</span> and <span style="font-weight: bold;">SQL Server,</span> committed to building innovative, high-performance web applications.
+          Skilled in designing intuitive and responsive front-end interfaces, while developing robust, scalable back-end systems that power seamless user experiences.
+          Proficient in leveraging TypeScript, C#, and SQL Server to deliver efficient, secure, and optimized solutions for complex challenges.</p>
+      </div>
+      </div>
+    </div>
+  </header>
+
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Hi, I'm Man Singh, a passionate Front-End Developer with 6 years of experience in building responsive, user-friendly websites. I specialize in HTML, CSS, and Angular. I create dynamic, visually appealing web applications and ensure they are optimized for performance, responsiveness, and accessibility.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2>Skills & Technologies</h2>
+      <ul class="skills-list">
+        <li><strong>.NET MVC</strong> - Proficient in building web applications using **ASP.NET MVC** for structured, scalable solutions.</li>
+        <li><strong>.NET Core</strong> - Strong experience in building cross-platform applications and REST APIs using **ASP.NET Core**.</li>
+        <li><strong>Angular </strong> - Strong experience in building dynamic web apps with Angular framework.</li>
+        <li><strong>jQuery</strong> - Experienced in using jQuery for DOM manipulation, animations, and AJAX calls.</li>
+        <li><strong>TypeScript</strong> - Used in Angular projects to improve code quality and structure.</li>
+        <li><strong>Version Control</strong> - Experienced with Git and GitHub for version control and project management.</li>
+        <li><strong>C# LINQ</strong> - Expertise in using **LINQ** for querying data collections in a readable and efficient manner.</li>
+        <li><strong>ADO.NET</strong> - Proficient in using **ADO.NET** for database connections, queries, and data manipulation in **.NET** applications.</li>
+        <li><strong>SQL Server</strong> - Expertise in designing, querying, and optimizing databases with **SQL Server**.</li>
+        <li><strong>Web API & REST API</strong> - Experience in developing and consuming **RESTful APIs** using **ASP.NET Core Web API** for efficient data handling.</li>
+    </ul>
+    
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2>Experience</h2>
+      <div class="experience-item">
+        <h3>FullStack Developer | Accenture Solution Pvt. Ltd.</h3>
+        <p class="job-duration"><strong>June 2021 - Present</strong></p>
+        <p class="job-description">
+          Contributed to the development and maintenance of web applications by implementing features using <strong>Angular</strong> for dynamic user interfaces. Assisted in the development of <strong>.NET Core</strong> APIs to support business logic and backend functionalities. Worked closely with database teams to design and optimize <strong>SQL Server</strong> queries and stored procedures, ensuring efficient data retrieval and management. Focused on building responsive, user-friendly web applications with a strong emphasis on performance, scalability, and cross-browser compatibility.
+        </p>
+        
+      </div>
+    
+    <div class="experience-item">
+      <h3>FullStack Developer | Glotelligence India Pvt. Ltd.</h3>
+      <p class="job-duration"><strong>Dec 2019 - May 2021</strong></p>
+      <p class="job-description">
+        Contributed to the development of web applications using <strong>ASP.NET MVC</strong> for the back-end, <strong>SQL Server</strong> for database management, and <strong>jQuery</strong> for enhancing front-end interactivity. Worked on implementing dynamic features, optimizing queries, and ensuring seamless data retrieval between the front-end and back-end. Focused on creating responsive and user-friendly interfaces while ensuring efficient and scalable database interactions.
+      </p>
+      
+  </div>
+  <div class="experience-item">
+    <h3>Web Developer | Intero Solution Pvt. Ltd.</h3>
+    <p class="job-duration"><strong>Feb 2019 - Nov 2019</strong></p>
+    <p class="job-description">
+      Contributed to the development of web applications using <strong>ASP.NET MVC</strong> for the back-end, <strong>SQL Server</strong> for database management, and <strong>jQuery</strong> for enhancing front-end interactivity. Worked on implementing dynamic features, optimizing queries, and ensuring seamless data retrieval between the front-end and back-end. Focused on creating responsive and user-friendly interfaces while ensuring efficient and scalable database interactions.
+    </p>
+    
+</div>
+
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <h2>Certifications</h2>
+      <ul class="certifications-list">
+        <li>Azure Fundamentals - <strong>Microsoft</strong></li>
+        <li>Azure Administrator Associate - <strong>Microsoft</strong></li>
+        <li>Agile Methodologies - <strong>Scrum Alliance</strong></li>
+    </ul>
+    
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <form action="submit_form.php" method="POST">
+        <label for="name">Name:</label>
+        <input type="text" id="name" [(ngModel)]="name" name="name" required>
+
+        <label for="ContactNumber">Phone Number:</label>
+        <input type="Phone" id="ContactNumber" [(ngModel)]="ContactNumber" name="ContactNumber" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" [(ngModel)]="email" name="email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" [(ngModel)]="message" required></textarea>
+
+        <button type="submit" (click)="saveContactUs()" class="button">Send Message</button>
+      </form>
+    </div>
+    
+    
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Man Singh. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://github.com/ManSingh" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/ManSingh" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

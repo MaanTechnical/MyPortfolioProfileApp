@@ -14,4 +14,7 @@ export class UserInfoService {
   GetUserDetails(): Observable<any[]> {
     return this.http.get<any[]>(this.apiUrl);
   }
+  saveUserDetails(userData:any):Observable<any[]> {
+    return this.http.post<any>(this.apiUrl, userData);
+  }
 }
