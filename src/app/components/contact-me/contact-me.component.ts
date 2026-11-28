@@ -13,30 +13,18 @@ import { FormsModule } from '@angular/forms';
   styleUrl: './contact-me.component.css'
 })
 export class ContactMeComponent {
-  users:{}=[];
   name: string = '';
   ContactNumber: string = '';
   email: string = '';
   message: string = '';
 
-  constructor(public userInfoService: UserInfoService){
-    this.userInfoService.GetUserDetails().subscribe((data:any) => {
-      this.users = data;
-    });
-  }
+  constructor(public userInfoService: UserInfoService) {}
 
-  ngOninit(){
-
-  }
-  saveContactUs(){
-    let formData = {
-      name: this.name,
-      ContactNumber: this.ContactNumber,
-      email: this.email,
-      message: this.message
-    };
-    this.userInfoService.saveUserDetails(formData).subscribe((response:any) => {
-      console.log('Form submitted successfully', response);
-    })
+  saveContactUs() {
+    const subject = encodeURIComponent(`Portfolio enquiry from ${this.name}`);
+    const body = encodeURIComponent(
+      `Name: ${this.name}\nPhone: ${this.ContactNumber}\nEmail: ${this.email}\n\n${this.message}`
+    );
+    window.location.href = `mailto:mansingh.yadav88@yahoo.com?subject=${subject}&body=${body}`;
   }
 }
