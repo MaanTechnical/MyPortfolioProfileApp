@@ -64,6 +64,8 @@
 .contact-form input:focus,.contact-form textarea:focus{border-color:#3478d4;box-shadow:0 0 0 3px rgba(52,120,212,.12)}
 .contact-form label:nth-of-type(3),.contact-form input:nth-of-type(3),.contact-form label:nth-of-type(4),.contact-form textarea,.contact-form button{grid-column:1/-1}
 .contact-form textarea{resize:vertical}.contact-form button{justify-self:start;margin-top:6px}
+.form-error{grid-column:1/-1;margin:4px 0 0;color:#a12622;font-size:.9rem;font-weight:700}
+.form-success{grid-column:1/-1;margin:4px 0 0;color:#176b3a;font-size:.9rem;font-weight:700}
 .site-footer{padding:24px 0;border-top:1px solid #2a3850;background:#111827}.footer-inner{display:flex;align-items:center;justify-content:space-between}.footer-inner p{margin:0;color:#aeb9c9;font-size:.82rem}.footer-inner a{color:#d9e2ef}
 :focus-visible{outline:3px solid #3478d4;outline-offset:3px}
 @media(max-width:900px){.hero-layout,.about-grid,.contact-layout{grid-template-columns:1fr}.hero{padding:72px 0}.hero-copy{text-align:center}.hero-description{margin-inline:auto}.hero-actions{justify-content:center}.hero-visual{justify-self:center;width:min(78%,390px)}.about-grid{gap:28px}.qualification-grid{grid-template-columns:1fr}.timeline:before{display:none}.timeline-item{grid-template-columns:1fr;gap:8px}.timeline-marker{display:none}.timeline-date{justify-self:start;margin:0 0 2px;padding:7px 10px}.timeline-content{margin-left:0}}

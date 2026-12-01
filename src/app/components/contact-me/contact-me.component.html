@@ -11,6 +11,7 @@
     </ul>
   </div>
 </nav>
+<app-chat></app-chat>
 
 <main>
   <header id="home" class="hero">
@@ -103,18 +104,21 @@
       </div>
     </div>
   </section>
-
   <section id="contact" class="section contact-section">
     <div class="container contact-layout">
       <div class="contact-copy"><p class="eyebrow">LET'S WORK TOGETHER</p><h2>Have a project or opportunity?</h2><p>I’m open to discussing new roles, technical challenges and enterprise application solutions.</p><div class="contact-details"><a href="mailto:mansingh.yadav88@yahoo.com">mansingh.yadav88&#64;yahoo.com</a><a href="tel:+919811002135">+91 9811002135</a></div></div>
       <form class="contact-form" (ngSubmit)="saveContactUs()">
         <label for="name">Your name</label><input type="text" id="name" [(ngModel)]="name" name="name" autocomplete="name" required>
-        <label for="ContactNumber">Phone number</label><input type="tel" id="ContactNumber" [(ngModel)]="ContactNumber" name="ContactNumber" autocomplete="tel">
+        <label for="ContactNumber">Phone number</label><input type="tel" id="ContactNumber" [(ngModel)]="ContactNumber" name="ContactNumber" autocomplete="tel" required>
         <label for="email">Email address</label><input type="email" id="email" [(ngModel)]="email" name="email" autocomplete="email" required>
         <label for="message">How can I help?</label><textarea id="message" name="message" [(ngModel)]="message" rows="4" required></textarea>
         <button type="submit" class="button">Send message <span aria-hidden="true">→</span></button>
+        <p *ngIf="submissionError" class="form-error" role="alert">{{ submissionError }}</p>
+        <p *ngIf="submissionSuccess" class="form-success" role="status">Thanks! Your message has been sent.</p>
+      <!-- <button type="submit" (click)="saveContactUs()" class="button">Send Message</button> -->
       </form>
     </div>
+    <!-- <app-chat></app-chat> -->
   </section>
 </main>
 
